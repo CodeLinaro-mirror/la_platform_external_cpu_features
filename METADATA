@@ -5,11 +5,12 @@ third_party {
     type: HOMEPAGE
     value: "https://github.com/google/cpu_features"
   }
-  url {
-    type: GIT
+  identifier {
+    type: "Git"
     value: "https://github.com/google/cpu_features.git"
+    version: "ba4bffa86cbb5456bdb34426ad22b9551278e2c0"
+    closest_version: "v0.9.0"
   }
-  version: "v0.9.0"
   license_type: NOTICE
   last_upgrade_date {
     year: 2023
